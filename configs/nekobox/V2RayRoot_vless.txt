@@ -1,6 +1,6 @@
 # V2RayRoot_vless
 # Source: https://raw.githubusercontent.com/V2RayRoot/V2RayConfig/refs/heads/main/Config/vless.txt
-# Updated: 2026-11-28T11:00:23.270617+00:00
+# Updated: 2026-11-28T19:13:03.684179+00:00
 # Total: 263
 # Protocols: vless: 263
 
