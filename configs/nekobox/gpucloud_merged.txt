@@ -1,6 +1,6 @@
 # gpucloud_merged
 # Source: https://s3c3.001.gpucloud.ru/wlr/merged.txt
-# Updated: 2026-12-08T05:51:08.620638+00:00
+# Updated: 2026-12-08T17:17:49.793663+00:00
 # Total: 10554
 # Protocols: hy2: 18, other: 51, ss: 2217, ssr: 1, trojan: 264, tuic: 2, vless: 7219, vmess: 782
 

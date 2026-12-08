@@ -1,6 +1,6 @@
 # yitong2333_proxy-minging
 # Source: https://raw.githubusercontent.com/yitong2333/proxy-minging/refs/heads/main/v2ray.txt
-# Updated: 2026-12-08T05:51:19.329212+00:00
+# Updated: 2026-12-08T17:18:15.284808+00:00
 # Total: 10136
 # Protocols: hy2: 43, hysteria: 6, other: 71, ss: 1846, ssr: 9, trojan: 480, vless: 6669, vmess: 1012
 
