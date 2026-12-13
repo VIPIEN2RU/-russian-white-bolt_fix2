@@ -1,6 +1,6 @@
 # bywarm_selected
 # Source: https://gitverse.ru/api/repos/bywarm/rser/raw/branch/master/selected.txt
-# Updated: 2026-12-13T03:24:02.287460+00:00
+# Updated: 2026-12-13T20:29:14.733584+00:00
 # Total: 256
 # Protocols: ss: 1, vless: 255
 
