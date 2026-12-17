@@ -1,6 +1,6 @@
 # cid-white_whitelist
 # Source: https://gitverse.ru/api/repos/cid-uskoritel/cid-white/raw/branch/master/whitelist.txt
-# Updated: 2026-12-17T11:59:23.771000+00:00
+# Updated: 2026-12-17T17:30:39.558072+00:00
 # Total: 143
 # Protocols: other: 2, vless: 141
 
