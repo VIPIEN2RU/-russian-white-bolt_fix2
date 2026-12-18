@@ -1,6 +1,6 @@
 # wuqb2i4f_mix-uri
 # Source: https://raw.githubusercontent.com/wuqb2i4f/xray-config-toolkit/main/output/base64/mix-uri
-# Updated: 2026-12-18T15:29:48.874362+00:00
+# Updated: 2026-12-18T21:23:08.526338+00:00
 # Total: 426
 # Protocols: vless: 162, vmess: 264
 
