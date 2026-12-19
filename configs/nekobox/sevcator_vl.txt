@@ -1,6 +1,6 @@
 # sevcator_vl
 # Source: https://raw.githubusercontent.com/sevcator/5ubscrpt10n/main/protocols/vl.txt
-# Updated: 2026-12-19T02:48:03.897007+00:00
+# Updated: 2026-12-19T08:45:53.303928+00:00
 # Total: 420430
 # Protocols: vless: 420430
 
