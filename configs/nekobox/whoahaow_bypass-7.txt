@@ -1,6 +1,6 @@
 # whoahaow_bypass-7
 # Source: https://raw.githubusercontent.com/whoahaow/rjsxrd/refs/heads/main/githubmirror/bypass/bypass-7.txt
-# Updated: 2026-12-19T23:40:46.751942+00:00
+# Updated: 2026-12-20T02:30:48.656508+00:00
 # Total: 102
 # Protocols: other: 8, ss: 2, trojan: 1, vless: 87, vmess: 4
 
