@@ -1,6 +1,6 @@
 # bywarm_wl
 # Source: https://gitverse.ru/api/repos/bywarm/rser/raw/branch/master/wl.txt
-# Updated: 2026-12-20T14:57:26.520950+00:00
+# Updated: 2026-12-20T18:59:40.808247+00:00
 # Total: 416
 # Protocols: other: 3, ss: 2, trojan: 1, vless: 409, vmess: 1
 

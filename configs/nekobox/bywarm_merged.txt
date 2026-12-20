@@ -1,6 +1,6 @@
 # bywarm_merged
 # Source: https://gitverse.ru/api/repos/bywarm/rser/raw/branch/master/merged.txt
-# Updated: 2026-12-20T14:57:35.377273+00:00
+# Updated: 2026-12-20T18:59:57.062100+00:00
 # Total: 9535
 # Protocols: hy2: 31, other: 44, ss: 2451, trojan: 220, tuic: 4, vless: 5306, vmess: 1479
 
