@@ -1,6 +1,6 @@
 # BLACK_SS_All
 # Source: https://raw.githubusercontent.com/igareck/vpn-configs-for-russia/refs/heads/main/BLACK_SS+All_RUS.txt
-# Updated: 2026-12-21T00:00:32.035281+00:00
+# Updated: 2026-12-21T03:44:46.117413+00:00
 # Total: 599
 # Protocols: other: 21, trojan: 2, vmess: 576
 
