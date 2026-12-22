@@ -1,6 +1,6 @@
 # ByeWhiteLists2
 # Source: https://raw.githubusercontent.com/ByeWhiteLists/ByeWhiteLists2/refs/heads/main/ByeWhiteLists2.txt
-# Updated: 2026-12-22T13:03:26.637440+00:00
+# Updated: 2026-12-22T20:40:13.645930+00:00
 # Total: 1031
 # Protocols: vless: 1031
 
