@@ -1,6 +1,6 @@
 # BLACK_VLESS_RUS
 # Source: https://raw.githubusercontent.com/igareck/vpn-configs-for-russia/refs/heads/main/BLACK_VLESS_RUS.txt
-# Updated: 2026-12-22T04:28:53.016750+00:00
+# Updated: 2026-12-22T13:02:59.493360+00:00
 # Total: 587
 # Protocols: other: 1, vless: 586
 
