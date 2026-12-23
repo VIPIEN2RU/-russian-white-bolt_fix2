@@ -1,6 +1,6 @@
 # sakha1370_OpenRay
 # Source: https://github.com/sakha1370/OpenRay/raw/refs/heads/main/output/all_valid_proxies.txt
-# Updated: 2026-12-23T09:17:28.380454+00:00
+# Updated: 2026-12-23T18:20:10.047057+00:00
 # Total: 5957
 # Protocols: hy2: 130, hysteria: 12, other: 762, ss: 329, ssr: 2, trojan: 132, tuic: 1, vless: 3920, vmess: 669
 
