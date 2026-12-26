@@ -1,32 +1,33 @@
 {
-  "updated": "2026-12-26T17:03:41.583403+00:00",
+  "updated": "2026-12-26T21:10:48.146010+00:00",
   "total_sources": 57,
-  "success": 24,
-  "failed": 33,
-  "total_configs": 29590,
+  "success": 31,
+  "failed": 26,
+  "total_configs": 468809,
   "total_protocols": {
-    "vless": 16863,
-    "ss": 7509,
-    "vmess": 2925,
-    "other": 282,
-    "hysteria": 24,
-    "trojan": 1603,
-    "tor_bridge": 5,
-    "ip": 102,
-    "bridge": 147,
-    "hy2": 128,
-    "tuic": 2
+    "vless": 449711,
+    "ss": 9808,
+    "vmess": 4791,
+    "other": 1614,
+    "hysteria": 42,
+    "trojan": 2167,
+    "tor_bridge": 8,
+    "ip": 136,
+    "bridge": 213,
+    "hy2": 306,
+    "tuic": 3,
+    "ssr": 10
   },
   "configs": [
     {
       "name": "Alley_Config_1",
       "category": "nekobox",
       "filename": "Alley_Config_1.txt",
-      "count": 1217,
+      "count": 1254,
       "protocols": {
-        "vless": 627,
-        "ss": 349,
-        "vmess": 140,
+        "vless": 655,
+        "ss": 356,
+        "vmess": 142,
         "other": 73,
         "hysteria": 12,
         "trojan": 16
@@ -35,19 +36,19 @@
       "app": "Nekobox",
       "app_icon": "nekobox",
       "app_url": "https://nekobox.one",
-      "size_kb": 272.8,
-      "hash": "450ef0d3",
-      "updated": "2026-12-26 17:02 UTC"
+      "size_kb": 281.3,
+      "hash": "66bbd352",
+      "updated": "2026-12-26 21:09 UTC"
     },
     {
       "name": "Alley_Config_2",
       "category": "nekobox",
       "filename": "Alley_Config_2.txt",
-      "count": 1217,
+      "count": 1254,
       "protocols": {
-        "vless": 627,
-        "ss": 349,
-        "vmess": 140,
+        "vless": 655,
+        "ss": 356,
+        "vmess": 142,
         "other": 73,
         "hysteria": 12,
         "trojan": 16
@@ -56,79 +57,129 @@
       "app": "Nekobox",
       "app_icon": "nekobox",
       "app_url": "https://nekobox.one",
-      "size_kb": 272.8,
-      "hash": "450ef0d3",
-      "updated": "2026-12-26 17:02 UTC"
+      "size_kb": 281.3,
+      "hash": "66bbd352",
+      "updated": "2026-12-26 21:09 UTC"
+    },
+    {
+      "name": "BLACK_VLESS_RUS",
+      "category": "v2ray",
+      "filename": "BLACK_VLESS_RUS.txt",
+      "count": 290,
+      "protocols": {
+        "other": 1,
+        "vless": 289
+      },
+      "url": "https://raw.githubusercontent.com/igareck/vpn-configs-for-russia/refs/heads/main/BLACK_VLESS_RUS.txt",
+      "app": "V2RayNG",
+      "app_icon": "v2ray",
+      "app_url": "https://getv2rayng.com",
+      "size_kb": 85.7,
+      "hash": "c7bc0461",
+      "updated": "2026-12-26 21:09 UTC"
     },
     {
       "name": "BLACK_SS_All",
       "category": "v2ray",
       "filename": "BLACK_SS_All.txt",
-      "count": 100,
+      "count": 94,
       "protocols": {
-        "other": 7,
-        "vmess": 93
+        "other": 9,
+        "vmess": 85
       },
       "url": "https://raw.githubusercontent.com/igareck/vpn-configs-for-russia/refs/heads/main/BLACK_SS+All_RUS.txt",
       "app": "V2RayNG",
       "app_icon": "v2ray",
       "app_url": "https://getv2rayng.com",
-      "size_kb": 39.0,
-      "hash": "ac6d8b8b",
-      "updated": "2026-12-26 17:02 UTC"
+      "size_kb": 36.4,
+      "hash": "3c8fa24c",
+      "updated": "2026-12-26 21:09 UTC"
+    },
+    {
+      "name": "TOR_BRIDGES_TOP100",
+      "category": "happ",
+      "filename": "TOR_BRIDGES_TOP100.txt",
+      "count": 103,
+      "protocols": {
+        "tor_bridge": 3,
+        "ip": 37,
+        "bridge": 62,
+        "other": 1
+      },
+      "url": "https://raw.githubusercontent.com/igareck/vpn-configs-for-russia/refs/heads/main/TOR-BRIDGES/TOR_BRIDGES_TOP100.txt",
+      "app": "Happ VPN",
+      "app_icon": "happ",
+      "app_url": "https://happ.su",
+      "size_kb": 12.0,
+      "hash": "90ebce46",
+      "updated": "2026-12-26 21:09 UTC"
     },
     {
       "name": "TOR_BRIDGES_ALL",
       "category": "happ",
       "filename": "TOR_BRIDGES_ALL.txt",
-      "count": 260,
+      "count": 262,
       "protocols": {
         "tor_bridge": 5,
-        "ip": 102,
-        "bridge": 147,
-        "other": 6
+        "ip": 99,
+        "bridge": 151,
+        "other": 7
       },
       "url": "https://raw.githubusercontent.com/igareck/vpn-configs-for-russia/refs/heads/main/TOR-BRIDGES/TOR_BRIDGES_ALL.txt",
       "app": "Happ VPN",
       "app_icon": "happ",
       "app_url": "https://happ.su",
-      "size_kb": 29.4,
-      "hash": "11b54a2d",
-      "updated": "2026-12-26 17:02 UTC"
+      "size_kb": 29.9,
+      "hash": "7b2ded29",
+      "updated": "2026-12-26 21:09 UTC"
+    },
+    {
+      "name": "VLESS_Reality_White",
+      "category": "v2ray",
+      "filename": "VLESS_Reality_White.txt",
+      "count": 1,
+      "protocols": {
+        "other": 1
+      },
+      "url": "https://raw.githubusercontent.com/igareck/vpn-configs-for-russia/refs/heads/main/Vless-Reality-White-Lists-Rus-Mobile.txt",
+      "app": "V2RayNG",
+      "app_icon": "v2ray",
+      "app_url": "https://getv2rayng.com",
+      "size_kb": 0.3,
+      "hash": "256f1697",
+      "updated": "2026-12-26 21:09 UTC"
     },
     {
       "name": "WHITE_CIDR_RU_All",
       "category": "nekobox",
       "filename": "WHITE_CIDR_RU_All.txt",
-      "count": 11,
+      "count": 1,
       "protocols": {
-        "other": 1,
-        "vless": 10
+        "other": 1
       },
       "url": "https://raw.githubusercontent.com/igareck/vpn-configs-for-russia/refs/heads/main/WHITE-CIDR-RU-all.txt",
       "app": "Nekobox",
       "app_icon": "nekobox",
       "app_url": "https://nekobox.one",
-      "size_kb": 3.0,
-      "hash": "9b8deac9",
-      "updated": "2026-12-26 17:02 UTC"
+      "size_kb": 0.3,
+      "hash": "761be201",
+      "updated": "2026-12-26 21:09 UTC"
     },
     {
       "name": "WHITE_CIDR_RU_checked",
       "category": "nekobox",
       "filename": "WHITE_CIDR_RU_checked.txt",
-      "count": 6,
+      "count": 1,
       "protocols": {
-        "other": 1,
-        "vless": 5
+        "other": 1
       },
       "url": "https://raw.githubusercontent.com/igareck/vpn-configs-for-russia/refs/heads/main/WHITE-CIDR-RU-checked.txt",
       "app": "Nekobox",
       "app_icon": "nekobox",
       "app_url": "https://nekobox.one",
-      "size_kb": 1.8,
-      "hash": "b240da72",
-      "updated": "2026-12-26 17:02 UTC"
+      "size_kb": 0.3,
+      "hash": "40a022a4",
+      "updated": "2026-12-26 21:09 UTC"
     },
     {
       "name": "WHITE_SNI_RU_All",
@@ -143,8 +194,8 @@
       "app_icon": "nekobox",
       "app_url": "https://nekobox.one",
       "size_kb": 0.3,
-      "hash": "a386f25b",
-      "updated": "2026-12-26 17:02 UTC"
+      "hash": "2a629968",
+      "updated": "2026-12-26 21:09 UTC"
     },
     {
       "name": "cid-white_whitelist",
@@ -161,7 +212,7 @@
       "app_url": "https://nekobox.one",
       "size_kb": 34.7,
       "hash": "491be7fe",
-      "updated": "2026-12-26 17:02 UTC"
+      "updated": "2026-12-26 21:09 UTC"
     },
     {
       "name": "bywarm_selected",
@@ -178,17 +229,17 @@
       "app_url": "https://nekobox.one",
       "size_kb": 78.4,
       "hash": "e8b9f8f0",
-      "updated": "2026-12-26 17:02 UTC"
+      "updated": "2026-12-26 21:09 UTC"
     },
     {
       "name": "bywarm_wl",
       "category": "nekobox",
       "filename": "bywarm_wl.txt",
-      "count": 624,
+      "count": 623,
       "protocols": {
         "other": 3,
         "vless": 598,
-        "ss": 17,
+        "ss": 16,
         "trojan": 1,
         "vmess": 5
       },
@@ -196,21 +247,21 @@
       "app": "Nekobox",
       "app_icon": "nekobox",
       "app_url": "https://nekobox.one",
-      "size_kb": 194.5,
-      "hash": "31f2fe64",
-      "updated": "2026-12-26 17:02 UTC"
+      "size_kb": 194.3,
+      "hash": "d5d69a7f",
+      "updated": "2026-12-26 21:09 UTC"
     },
     {
       "name": "gpucloud_merged",
       "category": "nekobox",
       "filename": "gpucloud_merged.txt",
-      "count": 11125,
+      "count": 11104,
       "protocols": {
-        "other": 51,
-        "vless": 5793,
+        "other": 49,
+        "vless": 5768,
         "vmess": 1116,
         "trojan": 781,
-        "ss": 3319,
+        "ss": 3325,
         "hy2": 64,
         "tuic": 1
       },
@@ -218,21 +269,21 @@
       "app": "Nekobox",
       "app_icon": "nekobox",
       "app_url": "https://nekobox.one",
-      "size_kb": 2848.3,
-      "hash": "04f12edd",
-      "updated": "2026-12-26 17:03 UTC"
+      "size_kb": 2842.4,
+      "hash": "165e2964",
+      "updated": "2026-12-26 21:10 UTC"
     },
     {
       "name": "bywarm_merged",
       "category": "nekobox",
       "filename": "bywarm_merged.txt",
-      "count": 11120,
+      "count": 11099,
       "protocols": {
-        "other": 46,
-        "vless": 5793,
+        "other": 44,
+        "vless": 5768,
         "vmess": 1116,
         "trojan": 781,
-        "ss": 3319,
+        "ss": 3325,
         "hy2": 64,
         "tuic": 1
       },
@@ -240,9 +291,9 @@
       "app": "Nekobox",
       "app_icon": "nekobox",
       "app_url": "https://nekobox.one",
-      "size_kb": 2847.9,
-      "hash": "8337b63c",
-      "updated": "2026-12-26 17:03 UTC"
+      "size_kb": 2842.1,
+      "hash": "50ce173f",
+      "updated": "2026-12-26 21:10 UTC"
     },
     {
       "name": "ByeWhiteLists2",
@@ -258,7 +309,7 @@
       "app_url": "https://nekobox.one",
       "size_kb": 306.8,
       "hash": "4ef0c6b9",
-      "updated": "2026-12-26 17:03 UTC"
+      "updated": "2026-12-26 21:10 UTC"
     },
     {
       "name": "SilentGhostCodes_Whitelist",
@@ -276,7 +327,7 @@
       "app_url": "https://nekobox.one",
       "size_kb": 44.2,
       "hash": "1d568ae2",
-      "updated": "2026-12-26 17:03 UTC"
+      "updated": "2026-12-26 21:10 UTC"
     },
     {
       "name": "SilentGhostCodes_Whitelist2",
@@ -293,7 +344,7 @@
       "app_url": "https://nekobox.one",
       "size_kb": 36.5,
       "hash": "7c97dbce",
-      "updated": "2026-12-26 17:03 UTC"
+      "updated": "2026-12-26 21:10 UTC"
     },
     {
       "name": "SilentGhostCodes_BlackList",
@@ -310,7 +361,70 @@
       "app_url": "https://nekobox.one",
       "size_kb": 2.4,
       "hash": "62ceefe6",
-      "updated": "2026-12-26 17:03 UTC"
+      "updated": "2026-12-26 21:10 UTC"
+    },
+    {
+      "name": "sakha1370_OpenRay",
+      "category": "nekobox",
+      "filename": "sakha1370_OpenRay.txt",
+      "count": 7923,
+      "protocols": {
+        "other": 1257,
+        "vless": 5121,
+        "ss": 453,
+        "hy2": 135,
+        "vmess": 858,
+        "trojan": 85,
+        "hysteria": 12,
+        "ssr": 1,
+        "tuic": 1
+      },
+      "url": "https://github.com/sakha1370/OpenRay/raw/refs/heads/main/output/all_valid_proxies.txt",
+      "app": "Nekobox",
+      "app_icon": "nekobox",
+      "app_url": "https://nekobox.one",
+      "size_kb": 1925.3,
+      "hash": "8d79a3f0",
+      "updated": "2026-12-26 21:10 UTC"
+    },
+    {
+      "name": "sevcator_vl",
+      "category": "nekobox",
+      "filename": "sevcator_vl.txt",
+      "count": 420430,
+      "protocols": {
+        "vless": 420430
+      },
+      "url": "https://raw.githubusercontent.com/sevcator/5ubscrpt10n/main/protocols/vl.txt",
+      "app": "Nekobox",
+      "app_icon": "nekobox",
+      "app_url": "https://nekobox.one",
+      "size_kb": 102241.0,
+      "hash": "2075b3d8",
+      "updated": "2026-12-26 21:10 UTC"
+    },
+    {
+      "name": "yitong2333_proxy-minging",
+      "category": "nekobox",
+      "filename": "yitong2333_proxy-minging.txt",
+      "count": 10136,
+      "protocols": {
+        "ss": 1846,
+        "hy2": 43,
+        "other": 71,
+        "hysteria": 6,
+        "ssr": 9,
+        "trojan": 480,
+        "vless": 6669,
+        "vmess": 1012
+      },
+      "url": "https://raw.githubusercontent.com/yitong2333/proxy-minging/refs/heads/main/v2ray.txt",
+      "app": "Nekobox",
+      "app_icon": "nekobox",
+      "app_url": "https://nekobox.one",
+      "size_kb": 2214.6,
+      "hash": "1f254006",
+      "updated": "2026-12-26 21:10 UTC"
     },
     {
       "name": "roosterkid_V2RAY_RAW",
@@ -318,8 +432,8 @@
       "filename": "roosterkid_V2RAY_RAW.txt",
       "count": 150,
       "protocols": {
-        "vless": 5,
-        "ss": 123,
+        "vless": 11,
+        "ss": 117,
         "vmess": 21,
         "trojan": 1
       },
@@ -327,26 +441,44 @@
       "app": "Nekobox",
       "app_icon": "nekobox",
       "app_url": "https://nekobox.one",
-      "size_kb": 23.2,
-      "hash": "8177e5df",
-      "updated": "2026-12-26 17:03 UTC"
+      "size_kb": 24.4,
+      "hash": "df09534e",
+      "updated": "2026-12-26 21:10 UTC"
+    },
+    {
+      "name": "CidVpn_general",
+      "category": "nekobox",
+      "filename": "CidVpn_general.txt",
+      "count": 359,
+      "protocols": {
+        "other": 2,
+        "vless": 357
+      },
+      "url": "https://raw.githubusercontent.com/CidVpn/cid-vpn-config/refs/heads/main/general.txt",
+      "app": "Nekobox",
+      "app_icon": "nekobox",
+      "app_url": "https://nekobox.one",
+      "size_kb": 79.2,
+      "hash": "2c8c3512",
+      "updated": "2026-12-26 21:10 UTC"
     },
     {
       "name": "Pawdroid_Free-servers",
       "category": "nekobox",
       "filename": "Pawdroid_Free-servers.txt",
-      "count": 17,
+      "count": 18,
       "protocols": {
-        "vmess": 9,
-        "vless": 8
+        "vless": 5,
+        "ss": 4,
+        "vmess": 9
       },
       "url": "https://raw.githubusercontent.com/Pawdroid/Free-servers/refs/heads/main/sub",
       "app": "Nekobox",
       "app_icon": "nekobox",
       "app_url": "https://nekobox.one",
-      "size_kb": 6.2,
-      "hash": "9c825539",
-      "updated": "2026-12-26 17:03 UTC"
+      "size_kb": 6.0,
+      "hash": "48ec1d9f",
+      "updated": "2026-12-26 21:10 UTC"
     },
     {
       "name": "wuqb2i4f_mix-uri",
@@ -363,23 +495,23 @@
       "app_url": "https://nekobox.one",
       "size_kb": 97.6,
       "hash": "4a118cd7",
-      "updated": "2026-12-26 17:03 UTC"
+      "updated": "2026-12-26 21:10 UTC"
     },
     {
       "name": "Mr-Meshky_vify_vless",
       "category": "nekobox",
       "filename": "Mr-Meshky_vify_vless.txt",
-      "count": 802,
+      "count": 800,
       "protocols": {
-        "vless": 802
+        "vless": 800
       },
       "url": "https://github.com/Mr-Meshky/vify/raw/refs/heads/main/configs/vless.txt",
       "app": "Nekobox",
       "app_icon": "nekobox",
       "app_url": "https://nekobox.one",
-      "size_kb": 219.6,
-      "hash": "1dc53603",
-      "updated": "2026-12-26 17:03 UTC"
+      "size_kb": 219.2,
+      "hash": "5c2f1019",
+      "updated": "2026-12-26 21:10 UTC"
     },
     {
       "name": "V2RayRoot_vless",
@@ -395,26 +527,25 @@
       "app_url": "https://nekobox.one",
       "size_kb": 69.8,
       "hash": "cc2771e4",
-      "updated": "2026-12-26 17:03 UTC"
+      "updated": "2026-12-26 21:10 UTC"
     },
     {
       "name": "whoahaow_bypass-7",
       "category": "nekobox",
       "filename": "whoahaow_bypass-7.txt",
-      "count": 278,
+      "count": 244,
       "protocols": {
         "other": 4,
-        "vless": 241,
-        "ss": 32,
-        "trojan": 1
+        "vless": 231,
+        "ss": 9
       },
       "url": "https://raw.githubusercontent.com/whoahaow/rjsxrd/refs/heads/main/githubmirror/bypass/bypass-7.txt",
       "app": "Nekobox",
       "app_icon": "nekobox",
       "app_url": "https://nekobox.one",
-      "size_kb": 74.2,
-      "hash": "9ae4b20b",
-      "updated": "2026-12-26 17:03 UTC"
+      "size_kb": 67.4,
+      "hash": "5cd5adad",
+      "updated": "2026-12-26 21:10 UTC"
     },
     {
       "name": "SER38Off_happ-subscription",
@@ -432,7 +563,7 @@
       "app_url": "https://nekobox.one",
       "size_kb": 81.4,
       "hash": "749d9240",
-      "updated": "2026-12-26 17:03 UTC"
+      "updated": "2026-12-26 21:10 UTC"
     },
     {
       "name": "obwlsub_wwh",
@@ -449,7 +580,7 @@
       "app_url": "https://nekobox.one",
       "size_kb": 0.7,
       "hash": "ae08b2a5",
-      "updated": "2026-12-26 17:03 UTC"
+      "updated": "2026-12-26 21:10 UTC"
     }
   ],
   "errors": [
@@ -464,21 +595,6 @@
       "error": "404 Client Error: Not Found for url: https://raw.githubusercontent.com/EtoNeYaProject/etoneyaproject.github.io/refs/heads/main/1"
     },
     {
-      "name": "BLACK_VLESS_RUS",
-      "url": "https://raw.githubusercontent.com/igareck/vpn-configs-for-russia/refs/heads/main/BLACK_VLESS_RUS.txt",
-      "error": "503 Server Error: Backend.max_conn reached for url: https://raw.githubusercontent.com/igareck/vpn-configs-for-russia/refs/heads/main/BLACK_VLESS_RUS.txt"
-    },
-    {
-      "name": "TOR_BRIDGES_TOP100",
-      "url": "https://raw.githubusercontent.com/igareck/vpn-configs-for-russia/refs/heads/main/TOR-BRIDGES/TOR_BRIDGES_TOP100.txt",
-      "error": "503 Server Error: Backend.max_conn reached for url: https://raw.githubusercontent.com/igareck/vpn-configs-for-russia/refs/heads/main/TOR-BRIDGES/TOR_BRIDGES_TOP100.txt"
-    },
-    {
-      "name": "VLESS_Reality_White",
-      "url": "https://raw.githubusercontent.com/igareck/vpn-configs-for-russia/refs/heads/main/Vless-Reality-White-Lists-Rus-Mobile.txt",
-      "error": "503 Server Error: Backend.max_conn reached for url: https://raw.githubusercontent.com/igareck/vpn-configs-for-russia/refs/heads/main/Vless-Reality-White-Lists-Rus-Mobile.txt"
-    },
-    {
       "name": "EtoNeYa_Raw_2",
       "url": "https://raw.githubusercontent.com/EtoNeYaProject/etoneyaproject.github.io/refs/heads/main/2",
       "error": "404 Client Error: Not Found for url: https://raw.githubusercontent.com/EtoNeYaProject/etoneyaproject.github.io/refs/heads/main/2"
@@ -491,7 +607,7 @@
     {
       "name": "EtoNeYa_general",
       "url": "https://raw.githubusercontent.com/EtoNeYaProject/etoneyaproject.github.io/refs/heads/main/general.txt",
-      "error": "503 Server Error: Backend.max_conn reached for url: https://raw.githubusercontent.com/EtoNeYaProject/etoneyaproject.github.io/refs/heads/main/general.txt"
+      "error": "404 Client Error: Not Found for url: https://raw.githubusercontent.com/EtoNeYaProject/etoneyaproject.github.io/refs/heads/main/general.txt"
     },
     {
       "name": "Worker_sub",
@@ -516,12 +632,12 @@
     {
       "name": "kort0881_vless_ru",
       "url": "https://raw.githubusercontent.com/kort0881/vpn-vless-configs-russia/main/githubmirror/ru-sni/vless_ru.txt",
-      "error": "503 Server Error: Backend.max_conn reached for url: https://raw.githubusercontent.com/kort0881/vpn-vless-configs-russia/main/githubmirror/ru-sni/vless_ru.txt"
+      "error": "404 Client Error: Not Found for url: https://raw.githubusercontent.com/kort0881/vpn-vless-configs-russia/main/githubmirror/ru-sni/vless_ru.txt"
     },
     {
       "name": "kort0881_vmess",
       "url": "https://raw.githubusercontent.com/kort0881/vpn-vless-configs-russia/main/githubmirror/clean/vmess.txt",
-      "error": "503 Server Error: Backend.max_conn reached for url: https://raw.githubusercontent.com/kort0881/vpn-vless-configs-russia/main/githubmirror/clean/vmess.txt"
+      "error": "404 Client Error: Not Found for url: https://raw.githubusercontent.com/kort0881/vpn-vless-configs-russia/main/githubmirror/clean/vmess.txt"
     },
     {
       "name": "kort0881_trojan",
@@ -531,7 +647,7 @@
     {
       "name": "kort0881_ss",
       "url": "https://raw.githubusercontent.com/kort0881/vpn-vless-configs-russia/main/githubmirror/clean/ss.txt",
-      "error": "503 Server Error: Backend.max_conn reached for url: https://raw.githubusercontent.com/kort0881/vpn-vless-configs-russia/main/githubmirror/clean/ss.txt"
+      "error": "404 Client Error: Not Found for url: https://raw.githubusercontent.com/kort0881/vpn-vless-configs-russia/main/githubmirror/clean/ss.txt"
     },
     {
       "name": "nowmeow_whitelist",
@@ -567,26 +683,6 @@
       "name": "Worker_edikru",
       "url": "https://vlesstrojan.alexanderyurievich88.workers.dev?token=sub&name=edikru",
       "error": "404 Client Error: Not Found for url: https://vlesstrojan.alexanderyurievich88.workers.dev/?token=sub&name=edikru"
-    },
-    {
-      "name": "sakha1370_OpenRay",
-      "url": "https://github.com/sakha1370/OpenRay/raw/refs/heads/main/output/all_valid_proxies.txt",
-      "error": "503 Server Error: Backend.max_conn reached for url: https://raw.githubusercontent.com/sakha1370/OpenRay/refs/heads/main/output/all_valid_proxies.txt"
-    },
-    {
-      "name": "sevcator_vl",
-      "url": "https://raw.githubusercontent.com/sevcator/5ubscrpt10n/main/protocols/vl.txt",
-      "error": "503 Server Error: Backend.max_conn reached for url: https://raw.githubusercontent.com/sevcator/5ubscrpt10n/main/protocols/vl.txt"
-    },
-    {
-      "name": "yitong2333_proxy-minging",
-      "url": "https://raw.githubusercontent.com/yitong2333/proxy-minging/refs/heads/main/v2ray.txt",
-      "error": "503 Server Error: Backend.max_conn reached for url: https://raw.githubusercontent.com/yitong2333/proxy-minging/refs/heads/main/v2ray.txt"
-    },
-    {
-      "name": "CidVpn_general",
-      "url": "https://raw.githubusercontent.com/CidVpn/cid-vpn-config/refs/heads/main/general.txt",
-      "error": "503 Server Error: Backend.max_conn reached for url: https://raw.githubusercontent.com/CidVpn/cid-vpn-config/refs/heads/main/general.txt"
     },
     {
       "name": "MahsaNetConfigTopic_xray",
