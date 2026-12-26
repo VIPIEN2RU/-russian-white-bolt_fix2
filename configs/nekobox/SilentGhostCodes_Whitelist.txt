@@ -1,6 +1,6 @@
 # SilentGhostCodes_Whitelist
 # Source: https://raw.githubusercontent.com/SilentGhostCodes/WhiteListVpn/refs/heads/main/Whitelist.txt
-# Updated: 2026-12-26T00:43:41.425382+00:00
+# Updated: 2026-12-26T09:11:47.468646+00:00
 # Total: 166
 # Protocols: other: 6, trojan: 4, vless: 156
 
