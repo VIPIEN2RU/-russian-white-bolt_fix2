@@ -1,6 +1,6 @@
 # Mr-Meshky_vify_vless
 # Source: https://github.com/Mr-Meshky/vify/raw/refs/heads/main/configs/vless.txt
-# Updated: 2026-12-27T17:35:10.920032+00:00
+# Updated: 2026-12-27T21:39:41.588191+00:00
 # Total: 830
 # Protocols: vless: 830
 
