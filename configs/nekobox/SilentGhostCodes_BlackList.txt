@@ -1,6 +1,6 @@
 # SilentGhostCodes_BlackList
 # Source: https://raw.githubusercontent.com/SilentGhostCodes/WhiteListVpn/refs/heads/main/BlackList.txt
-# Updated: 2026-12-26T21:10:31.407627+00:00
+# Updated: 2026-12-27T02:58:10.669980+00:00
 # Total: 9
 # Protocols: other: 2, vless: 7
 
