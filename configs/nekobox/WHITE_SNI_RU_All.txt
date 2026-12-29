@@ -1,11 +1,16 @@
 # WHITE_SNI_RU_All
 # Source: https://raw.githubusercontent.com/igareck/vpn-configs-for-russia/refs/heads/main/WHITE-SNI-RU-all.txt
-# Updated: 2026-12-29T00:01:15.779202+00:00
-# Total: 1
-# Protocols: other: 1
+# Updated: 2026-12-29T05:48:48.286466+00:00
+# Total: 5
+# Protocols: other: 1, vless: 4
 
 # profile-title: 🏳️ БЕЛЫЕ СПИСКИ 🏳️ WHITE LISTS | SNI-RU
 # profile-update-interval: 1
-# Date/Time: 2026-12-29 / 02:40 (Moscow)
-# Количество: 0
+# Date/Time: 2026-12-29 / 08:22 (Moscow)
+# Количество: 4
 # For more info and VPN-configs - visit: www.github.com/igareck/vpn-configs-for-russia
+
+vless://67f34ab2-5c3f-4bd8-a9b2-f7f6633338a6@152.228.123.131:9443?security=reality&sni=eh.vk.com&pbk=wKWPKUfELxWbpLht0LS9I28ncKuvUZIA2gLvOc1felQ&sid=37ee51464b9f3425&type=xhttp&path=%2Fru-de&mode=packet-up&fp=android#%F0%9F%87%AB%F0%9F%87%AE%20Finland%20%7C%20%5BSNI-RU%5D%20eh.vk.com
+vless://67f34ab2-5c3f-4bd8-a9b2-f7f6633338a6@152.228.123.131:9443?security=reality&sni=eh.vk.com&pbk=wKWPKUfELxWbpLht0LS9I28ncKuvUZIA2gLvOc1felQ&sid=37ee51464b9f3425&type=xhttp&path=%2Fru-de&mode=packet-up&fp=qq#%F0%9F%87%AB%F0%9F%87%AE%20Finland%20%7C%20%5BSNI-RU%5D%20eh.vk.com
+vless://67f34ab2-5c3f-4bd8-a9b2-f7f6633338a6@152.228.123.131:9443?security=reality&sni=eh.vk.com&pbk=wKWPKUfELxWbpLht0LS9I28ncKuvUZIA2gLvOc1felQ&sid=37ee51464b9f3425&type=xhttp&path=%2Fru-de&mode=packet-up&fp=safari#%F0%9F%87%AB%F0%9F%87%AE%20Finland%20%7C%20%5BSNI-RU%5D%20eh.vk.com
+vless://67f34ab2-5c3f-4bd8-a9b2-f7f6633338a6@152.228.123.131:9443?security=reality&sni=eh.vk.com&pbk=wKWPKUfELxWbpLht0LS9I28ncKuvUZIA2gLvOc1felQ&sid=37ee51464b9f3425&type=xhttp&path=%2Fru-de&mode=packet-up&fp=edge#%F0%9F%87%AB%F0%9F%87%AE%20Finland%20%5BSNI-RU%5D%20eh.vk.com
