@@ -1,7 +1,7 @@
 # VPN configs
 
-> Auto-update every 3 hours | Last: 2026-12-30T13:20:00.700567+00:00
-> Working sources: 28 / 57
+> Auto-update every 3 hours | Last: 2026-12-30T21:00:02.131143+00:00
+> Working sources: 31 / 57
 
 ---
 
@@ -15,118 +15,75 @@
 
 ---
 
-### V2RayNG Configs
-
-<details>
-<summary><b>BLACK_VLESS_RUS</b> — 182 configs, 47.0 KB, 2026-12-30 13:16 UTC</summary>
-
-| Parameter | Value |
-|-----------|-------|
-| File | BLACK_VLESS_RUS.txt |
-| Source | https://raw.githubusercontent.com/igareck/vpn-configs-for-russia/refs/heads/main/BLACK_VLESS_RUS.txt |
-| Configs | 182 |
-| Hash | 9e636e66 |
-| Download | [configs/v2ray/BLACK_VLESS_RUS.txt](configs/v2ray/BLACK_VLESS_RUS.txt) |
-
-</details>
-
-<details>
-<summary><b>BLACK_SS_All</b> — 147 configs, 55.9 KB, 2026-12-30 13:16 UTC</summary>
-
-| Parameter | Value |
-|-----------|-------|
-| File | BLACK_SS_All.txt |
-| Source | https://raw.githubusercontent.com/igareck/vpn-configs-for-russia/refs/heads/main/BLACK_SS+All_RUS.txt |
-| Configs | 147 |
-| Hash | 4155ac40 |
-| Download | [configs/v2ray/BLACK_SS_All.txt](configs/v2ray/BLACK_SS_All.txt) |
-
-</details>
-
-<details>
-<summary><b>VLESS_Reality_White</b> — 11 configs, 3.0 KB, 2026-12-30 13:16 UTC</summary>
-
-| Parameter | Value |
-|-----------|-------|
-| File | VLESS_Reality_White.txt |
-| Source | https://raw.githubusercontent.com/igareck/vpn-configs-for-russia/refs/heads/main/Vless-Reality-White-Lists-Rus-Mobile.txt |
-| Configs | 11 |
-| Hash | c87d4114 |
-| Download | [configs/v2ray/VLESS_Reality_White.txt](configs/v2ray/VLESS_Reality_White.txt) |
-
-</details>
-
-### Happ VPN Configs
-
-<details>
-<summary><b>TOR_BRIDGES_TOP100</b> — 103 configs, 11.9 KB, 2026-12-30 13:16 UTC</summary>
-
-| Parameter | Value |
-|-----------|-------|
-| File | TOR_BRIDGES_TOP100.txt |
-| Source | https://raw.githubusercontent.com/igareck/vpn-configs-for-russia/refs/heads/main/TOR-BRIDGES/TOR_BRIDGES_TOP100.txt |
-| Configs | 103 |
-| Hash | be5cf60a |
-| Download | [configs/happ/TOR_BRIDGES_TOP100.txt](configs/happ/TOR_BRIDGES_TOP100.txt) |
-
-</details>
-
-<details>
-<summary><b>TOR_BRIDGES_ALL</b> — 282 configs, 32.9 KB, 2026-12-30 13:16 UTC</summary>
-
-| Parameter | Value |
-|-----------|-------|
-| File | TOR_BRIDGES_ALL.txt |
-| Source | https://raw.githubusercontent.com/igareck/vpn-configs-for-russia/refs/heads/main/TOR-BRIDGES/TOR_BRIDGES_ALL.txt |
-| Configs | 282 |
-| Hash | a893fde2 |
-| Download | [configs/happ/TOR_BRIDGES_ALL.txt](configs/happ/TOR_BRIDGES_ALL.txt) |
-
-</details>
-
 ### Nekobox Configs
 
 <details>
-<summary><b>WHITE_CIDR_RU_All</b> — 11 configs, 3.0 KB, 2026-12-30 13:16 UTC</summary>
+<summary><b>Alley_Config_1</b> — 784 configs, 195.7 KB, 2026-12-30 20:59 UTC</summary>
+
+| Parameter | Value |
+|-----------|-------|
+| File | Alley_Config_1.txt |
+| Source | https://alley.serv00.net/1 |
+| Configs | 784 |
+| Hash | e9952bfd |
+| Download | [configs/nekobox/Alley_Config_1.txt](configs/nekobox/Alley_Config_1.txt) |
+
+</details>
+
+<details>
+<summary><b>Alley_Config_2</b> — 784 configs, 195.7 KB, 2026-12-30 20:59 UTC</summary>
+
+| Parameter | Value |
+|-----------|-------|
+| File | Alley_Config_2.txt |
+| Source | https://alley.serv00.net/2 |
+| Configs | 784 |
+| Hash | e9952bfd |
+| Download | [configs/nekobox/Alley_Config_2.txt](configs/nekobox/Alley_Config_2.txt) |
+
+</details>
+
+<details>
+<summary><b>WHITE_CIDR_RU_All</b> — 17 configs, 4.2 KB, 2026-12-30 20:59 UTC</summary>
 
 | Parameter | Value |
 |-----------|-------|
 | File | WHITE_CIDR_RU_All.txt |
 | Source | https://raw.githubusercontent.com/igareck/vpn-configs-for-russia/refs/heads/main/WHITE-CIDR-RU-all.txt |
-| Configs | 11 |
-| Hash | c8411698 |
+| Configs | 17 |
+| Hash | e436737a |
 | Download | [configs/nekobox/WHITE_CIDR_RU_All.txt](configs/nekobox/WHITE_CIDR_RU_All.txt) |
 
 </details>
 
 <details>
-<summary><b>WHITE_CIDR_RU_checked</b> — 6 configs, 1.9 KB, 2026-12-30 13:16 UTC</summary>
+<summary><b>WHITE_CIDR_RU_checked</b> — 2 configs, 0.5 KB, 2026-12-30 20:59 UTC</summary>
 
 | Parameter | Value |
 |-----------|-------|
 | File | WHITE_CIDR_RU_checked.txt |
 | Source | https://raw.githubusercontent.com/igareck/vpn-configs-for-russia/refs/heads/main/WHITE-CIDR-RU-checked.txt |
-| Configs | 6 |
-| Hash | c57650e4 |
+| Configs | 2 |
+| Hash | d5200997 |
 | Download | [configs/nekobox/WHITE_CIDR_RU_checked.txt](configs/nekobox/WHITE_CIDR_RU_checked.txt) |
 
 </details>
 
 <details>
-<summary><b>WHITE_SNI_RU_All</b> — 6 configs, 1.8 KB, 2026-12-30 13:16 UTC</summary>
+<summary><b>WHITE_SNI_RU_All</b> — 1 configs, 0.3 KB, 2026-12-30 20:59 UTC</summary>
 
 | Parameter | Value |
 |-----------|-------|
 | File | WHITE_SNI_RU_All.txt |
 | Source | https://raw.githubusercontent.com/igareck/vpn-configs-for-russia/refs/heads/main/WHITE-SNI-RU-all.txt |
-| Configs | 6 |
-| Hash | 387d319b |
+| Configs | 1 |
+| Hash | 1fd81ca2 |
 | Download | [configs/nekobox/WHITE_SNI_RU_All.txt](configs/nekobox/WHITE_SNI_RU_All.txt) |
 
 </details>
 
 <details>
-<summary><b>cid-white_whitelist</b> — 143 configs, 34.7 KB, 2026-12-30 13:17 UTC</summary>
+<summary><b>cid-white_whitelist</b> — 143 configs, 34.7 KB, 2026-12-30 20:59 UTC</summary>
 
 | Parameter | Value |
 |-----------|-------|
@@ -139,7 +96,7 @@
 </details>
 
 <details>
-<summary><b>bywarm_selected</b> — 256 configs, 78.4 KB, 2026-12-30 13:17 UTC</summary>
+<summary><b>bywarm_selected</b> — 256 configs, 78.4 KB, 2026-12-30 20:59 UTC</summary>
 
 | Parameter | Value |
 |-----------|-------|
@@ -152,33 +109,46 @@
 </details>
 
 <details>
-<summary><b>bywarm_wl</b> — 620 configs, 195.2 KB, 2026-12-30 13:17 UTC</summary>
+<summary><b>bywarm_wl</b> — 618 configs, 194.5 KB, 2026-12-30 20:59 UTC</summary>
 
 | Parameter | Value |
 |-----------|-------|
 | File | bywarm_wl.txt |
 | Source | https://gitverse.ru/api/repos/bywarm/rser/raw/branch/master/wl.txt |
-| Configs | 620 |
-| Hash | 610f8be7 |
+| Configs | 618 |
+| Hash | be6d3fe2 |
 | Download | [configs/nekobox/bywarm_wl.txt](configs/nekobox/bywarm_wl.txt) |
 
 </details>
 
 <details>
-<summary><b>bywarm_merged</b> — 12744 configs, 3359.6 KB, 2026-12-30 13:19 UTC</summary>
+<summary><b>gpucloud_merged</b> — 10421 configs, 2651.1 KB, 2026-12-30 20:59 UTC</summary>
+
+| Parameter | Value |
+|-----------|-------|
+| File | gpucloud_merged.txt |
+| Source | https://s3c3.001.gpucloud.ru/wlr/merged.txt |
+| Configs | 10421 |
+| Hash | 18895fe4 |
+| Download | [configs/nekobox/gpucloud_merged.txt](configs/nekobox/gpucloud_merged.txt) |
+
+</details>
+
+<details>
+<summary><b>bywarm_merged</b> — 10416 configs, 2650.6 KB, 2026-12-30 20:59 UTC</summary>
 
 | Parameter | Value |
 |-----------|-------|
 | File | bywarm_merged.txt |
 | Source | https://gitverse.ru/api/repos/bywarm/rser/raw/branch/master/merged.txt |
-| Configs | 12744 |
-| Hash | 7ee686ee |
+| Configs | 10416 |
+| Hash | 29be8294 |
 | Download | [configs/nekobox/bywarm_merged.txt](configs/nekobox/bywarm_merged.txt) |
 
 </details>
 
 <details>
-<summary><b>ByeWhiteLists2</b> — 1031 configs, 306.8 KB, 2026-12-30 13:19 UTC</summary>
+<summary><b>ByeWhiteLists2</b> — 1031 configs, 306.8 KB, 2026-12-30 20:59 UTC</summary>
 
 | Parameter | Value |
 |-----------|-------|
@@ -191,7 +161,7 @@
 </details>
 
 <details>
-<summary><b>SilentGhostCodes_Whitelist</b> — 166 configs, 44.2 KB, 2026-12-30 13:19 UTC</summary>
+<summary><b>SilentGhostCodes_Whitelist</b> — 166 configs, 44.2 KB, 2026-12-30 20:59 UTC</summary>
 
 | Parameter | Value |
 |-----------|-------|
@@ -204,7 +174,7 @@
 </details>
 
 <details>
-<summary><b>SilentGhostCodes_Whitelist2</b> — 137 configs, 36.5 KB, 2026-12-30 13:19 UTC</summary>
+<summary><b>SilentGhostCodes_Whitelist2</b> — 137 configs, 36.5 KB, 2026-12-30 20:59 UTC</summary>
 
 | Parameter | Value |
 |-----------|-------|
@@ -217,7 +187,7 @@
 </details>
 
 <details>
-<summary><b>SilentGhostCodes_BlackList</b> — 9 configs, 2.4 KB, 2026-12-30 13:19 UTC</summary>
+<summary><b>SilentGhostCodes_BlackList</b> — 9 configs, 2.4 KB, 2026-12-30 20:59 UTC</summary>
 
 | Parameter | Value |
 |-----------|-------|
@@ -230,7 +200,7 @@
 </details>
 
 <details>
-<summary><b>sakha1370_OpenRay</b> — 9154 configs, 2217.7 KB, 2026-12-30 13:19 UTC</summary>
+<summary><b>sakha1370_OpenRay</b> — 9154 configs, 2217.7 KB, 2026-12-30 20:59 UTC</summary>
 
 | Parameter | Value |
 |-----------|-------|
@@ -243,7 +213,7 @@
 </details>
 
 <details>
-<summary><b>sevcator_vl</b> — 420430 configs, 102241.0 KB, 2026-12-30 13:19 UTC</summary>
+<summary><b>sevcator_vl</b> — 420430 configs, 102241.0 KB, 2026-12-30 20:59 UTC</summary>
 
 | Parameter | Value |
 |-----------|-------|
@@ -256,7 +226,7 @@
 </details>
 
 <details>
-<summary><b>yitong2333_proxy-minging</b> — 10136 configs, 2214.6 KB, 2026-12-30 13:19 UTC</summary>
+<summary><b>yitong2333_proxy-minging</b> — 10136 configs, 2214.6 KB, 2026-12-30 20:59 UTC</summary>
 
 | Parameter | Value |
 |-----------|-------|
@@ -269,20 +239,20 @@
 </details>
 
 <details>
-<summary><b>roosterkid_V2RAY_RAW</b> — 150 configs, 20.5 KB, 2026-12-30 13:19 UTC</summary>
+<summary><b>roosterkid_V2RAY_RAW</b> — 13 configs, 3.1 KB, 2026-12-30 20:59 UTC</summary>
 
 | Parameter | Value |
 |-----------|-------|
 | File | roosterkid_V2RAY_RAW.txt |
 | Source | https://raw.githubusercontent.com/roosterkid/openproxylist/main/V2RAY_RAW.txt |
-| Configs | 150 |
-| Hash | deb7ad42 |
+| Configs | 13 |
+| Hash | 505c5e76 |
 | Download | [configs/nekobox/roosterkid_V2RAY_RAW.txt](configs/nekobox/roosterkid_V2RAY_RAW.txt) |
 
 </details>
 
 <details>
-<summary><b>CidVpn_general</b> — 359 configs, 79.2 KB, 2026-12-30 13:19 UTC</summary>
+<summary><b>CidVpn_general</b> — 359 configs, 79.2 KB, 2026-12-30 20:59 UTC</summary>
 
 | Parameter | Value |
 |-----------|-------|
@@ -295,20 +265,20 @@
 </details>
 
 <details>
-<summary><b>Pawdroid_Free-servers</b> — 6 configs, 1.6 KB, 2026-12-30 13:19 UTC</summary>
+<summary><b>Pawdroid_Free-servers</b> — 8 configs, 2.1 KB, 2026-12-30 20:59 UTC</summary>
 
 | Parameter | Value |
 |-----------|-------|
 | File | Pawdroid_Free-servers.txt |
 | Source | https://raw.githubusercontent.com/Pawdroid/Free-servers/refs/heads/main/sub |
-| Configs | 6 |
-| Hash | ff68514f |
+| Configs | 8 |
+| Hash | 69b6c35d |
 | Download | [configs/nekobox/Pawdroid_Free-servers.txt](configs/nekobox/Pawdroid_Free-servers.txt) |
 
 </details>
 
 <details>
-<summary><b>wuqb2i4f_mix-uri</b> — 355 configs, 97.6 KB, 2026-12-30 13:19 UTC</summary>
+<summary><b>wuqb2i4f_mix-uri</b> — 355 configs, 97.6 KB, 2026-12-30 20:59 UTC</summary>
 
 | Parameter | Value |
 |-----------|-------|
@@ -321,20 +291,20 @@
 </details>
 
 <details>
-<summary><b>Mr-Meshky_vify_vless</b> — 836 configs, 230.4 KB, 2026-12-30 13:19 UTC</summary>
+<summary><b>Mr-Meshky_vify_vless</b> — 830 configs, 229.2 KB, 2026-12-30 20:59 UTC</summary>
 
 | Parameter | Value |
 |-----------|-------|
 | File | Mr-Meshky_vify_vless.txt |
 | Source | https://github.com/Mr-Meshky/vify/raw/refs/heads/main/configs/vless.txt |
-| Configs | 836 |
-| Hash | 412f469c |
+| Configs | 830 |
+| Hash | 4aa02bf4 |
 | Download | [configs/nekobox/Mr-Meshky_vify_vless.txt](configs/nekobox/Mr-Meshky_vify_vless.txt) |
 
 </details>
 
 <details>
-<summary><b>V2RayRoot_vless</b> — 263 configs, 69.8 KB, 2026-12-30 13:19 UTC</summary>
+<summary><b>V2RayRoot_vless</b> — 263 configs, 69.8 KB, 2026-12-30 20:59 UTC</summary>
 
 | Parameter | Value |
 |-----------|-------|
@@ -347,20 +317,20 @@
 </details>
 
 <details>
-<summary><b>whoahaow_bypass-7</b> — 178 configs, 49.3 KB, 2026-12-30 13:19 UTC</summary>
+<summary><b>whoahaow_bypass-7</b> — 96 configs, 26.0 KB, 2026-12-30 20:59 UTC</summary>
 
 | Parameter | Value |
 |-----------|-------|
 | File | whoahaow_bypass-7.txt |
 | Source | https://raw.githubusercontent.com/whoahaow/rjsxrd/refs/heads/main/githubmirror/bypass/bypass-7.txt |
-| Configs | 178 |
-| Hash | e81b24de |
+| Configs | 96 |
+| Hash | b805013c |
 | Download | [configs/nekobox/whoahaow_bypass-7.txt](configs/nekobox/whoahaow_bypass-7.txt) |
 
 </details>
 
 <details>
-<summary><b>SER38Off_happ-subscription</b> — 298 configs, 81.4 KB, 2026-12-30 13:19 UTC</summary>
+<summary><b>SER38Off_happ-subscription</b> — 298 configs, 81.4 KB, 2026-12-30 20:59 UTC</summary>
 
 | Parameter | Value |
 |-----------|-------|
@@ -373,7 +343,7 @@
 </details>
 
 <details>
-<summary><b>obwlsub_wwh</b> — 4 configs, 0.7 KB, 2026-12-30 13:19 UTC</summary>
+<summary><b>obwlsub_wwh</b> — 4 configs, 0.7 KB, 2026-12-30 21:00 UTC</summary>
 
 | Parameter | Value |
 |-----------|-------|
@@ -385,13 +355,78 @@
 
 </details>
 
+### V2RayNG Configs
+
+<details>
+<summary><b>BLACK_VLESS_RUS</b> — 161 configs, 41.5 KB, 2026-12-30 20:59 UTC</summary>
+
+| Parameter | Value |
+|-----------|-------|
+| File | BLACK_VLESS_RUS.txt |
+| Source | https://raw.githubusercontent.com/igareck/vpn-configs-for-russia/refs/heads/main/BLACK_VLESS_RUS.txt |
+| Configs | 161 |
+| Hash | 2aa1a636 |
+| Download | [configs/v2ray/BLACK_VLESS_RUS.txt](configs/v2ray/BLACK_VLESS_RUS.txt) |
+
+</details>
+
+<details>
+<summary><b>BLACK_SS_All</b> — 139 configs, 53.2 KB, 2026-12-30 20:59 UTC</summary>
+
+| Parameter | Value |
+|-----------|-------|
+| File | BLACK_SS_All.txt |
+| Source | https://raw.githubusercontent.com/igareck/vpn-configs-for-russia/refs/heads/main/BLACK_SS+All_RUS.txt |
+| Configs | 139 |
+| Hash | 5c4a62f9 |
+| Download | [configs/v2ray/BLACK_SS_All.txt](configs/v2ray/BLACK_SS_All.txt) |
+
+</details>
+
+<details>
+<summary><b>VLESS_Reality_White</b> — 12 configs, 2.9 KB, 2026-12-30 20:59 UTC</summary>
+
+| Parameter | Value |
+|-----------|-------|
+| File | VLESS_Reality_White.txt |
+| Source | https://raw.githubusercontent.com/igareck/vpn-configs-for-russia/refs/heads/main/Vless-Reality-White-Lists-Rus-Mobile.txt |
+| Configs | 12 |
+| Hash | 0796b3f7 |
+| Download | [configs/v2ray/VLESS_Reality_White.txt](configs/v2ray/VLESS_Reality_White.txt) |
+
+</details>
+
+### Happ VPN Configs
+
+<details>
+<summary><b>TOR_BRIDGES_TOP100</b> — 103 configs, 13.1 KB, 2026-12-30 20:59 UTC</summary>
+
+| Parameter | Value |
+|-----------|-------|
+| File | TOR_BRIDGES_TOP100.txt |
+| Source | https://raw.githubusercontent.com/igareck/vpn-configs-for-russia/refs/heads/main/TOR-BRIDGES/TOR_BRIDGES_TOP100.txt |
+| Configs | 103 |
+| Hash | 4b253839 |
+| Download | [configs/happ/TOR_BRIDGES_TOP100.txt](configs/happ/TOR_BRIDGES_TOP100.txt) |
+
+</details>
+
+<details>
+<summary><b>TOR_BRIDGES_ALL</b> — 288 configs, 33.4 KB, 2026-12-30 20:59 UTC</summary>
+
+| Parameter | Value |
+|-----------|-------|
+| File | TOR_BRIDGES_ALL.txt |
+| Source | https://raw.githubusercontent.com/igareck/vpn-configs-for-russia/refs/heads/main/TOR-BRIDGES/TOR_BRIDGES_ALL.txt |
+| Configs | 288 |
+| Hash | ad2cb571 |
+| Download | [configs/happ/TOR_BRIDGES_ALL.txt](configs/happ/TOR_BRIDGES_ALL.txt) |
+
+</details>
+
 ### Unavailable sources
 
 - EtoNeYa_Main — HTTPSConnectionPool(host='etoneya.a9fm.site', port=443): Max retries exceeded wi
-
-- Alley_Config_1 — HTTPSConnectionPool(host='alley.serv00.net', port=443): Max retries exceeded wit
-
-- Alley_Config_2 — HTTPSConnectionPool(host='alley.serv00.net', port=443): Max retries exceeded wit
 
 - EtoNeYa_Raw_1 — 404 Client Error: Not Found for url: https://raw.githubusercontent.com/EtoNeYaPr
 
@@ -420,8 +455,6 @@
 - nowmeow_whitelist — 502 Server Error: Bad Gateway for url: https://nowmeow.pw/8ybBd3fdCAQ6Ew5H0d66Y1
 
 - wlrus_blackl — HTTPSConnectionPool(host='wlrus.lol', port=443): Max retries exceeded with url: 
-
-- gpucloud_merged — HTTPSConnectionPool(host='s3c3.001.gpucloud.ru', port=443): Max retries exceeded
 
 - whiteprime_white-list_available — 404 Client Error: Not Found for url: https://whiteprime.github.io/xraycheck/conf
 
@@ -466,4 +499,4 @@
 
 ---
 
-> Updated: 2026-12-30 16:20 UTC
+> Updated: 2026-12-31 00:00 UTC

@@ -1,6 +1,6 @@
 # obwlsub_wwh
 # Source: https://obwlsub.vercel.app/wwh
-# Updated: 2026-12-30T13:19:59.492964+00:00
+# Updated: 2026-12-30T21:00:00.779655+00:00
 # Total: 4
 # Protocols: other: 1, vless: 3
 
