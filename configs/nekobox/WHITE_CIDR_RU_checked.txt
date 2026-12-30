@@ -1,23 +1,17 @@
 # WHITE_CIDR_RU_checked
 # Source: https://raw.githubusercontent.com/igareck/vpn-configs-for-russia/refs/heads/main/WHITE-CIDR-RU-checked.txt
-# Updated: 2026-12-30T03:51:29.200296+00:00
-# Total: 12
-# Protocols: other: 1, vless: 11
+# Updated: 2026-12-30T13:16:56.176954+00:00
+# Total: 6
+# Protocols: other: 1, vless: 5
 
 # profile-title: 🏳️ БЕЛЫЕ СПИСКИ 🏳️ WHITE LISTS | CIDR | Только VK, Yandex, CDNvideo, Beeline
 # profile-update-interval: 1
-# Date/Time: 2026-12-30 / 05:46 (Moscow)
-# Количество: 11
+# Date/Time: 2026-12-30 / 15:52 (Moscow)
+# Количество: 5
 # For more info and VPN-configs - visit: www.github.com/igareck/vpn-configs-for-russia
 
-vless://ac100002-eb6f-11f0-8d36-0242be341edf@212.233.78.18:443?encryption=none&security=tls&sni=play-msk2-70-cdp4.uiu.fyi&alpn=h2%2Ch3&type=xhttp&path=%2Fapi%2Fv2%2F&host=play-msk2-70-cdp4.uiu.fyi&mode=auto&extra=%7B%22noGRPCHeader%22%3Afalse%2C%22scMaxEachPostBytes%22%3A1000000%2C%22scMinPostsIntervalMs%22%3A30%2C%22scStreamUpServerSecs%22%3A%2220-80%22%2C%22xPaddingBytes%22%3A%22100-1000%22%2C%22xmux%22%3A%7B%22cMaxReuseTimes%22%3A0%2C%22hKeepAlivePeriod%22%3A30%2C%22hMaxRequestTimes%22%3A%22600-900%22%2C%22hMaxReusableSecs%22%3A%221800-3000%22%2C%22maxConnections%22%3A1%7D%7D&fp=chrome#%F0%9F%87%AA%F0%9F%87%B8%20Spain%20%7C%20%F0%9F%8C%90%20%5B%2ACIDR%5D%20VK
-vless://ac100002-eb6f-11f0-8d36-0242be341edf@212.233.78.18:443?encryption=none&security=tls&sni=play-msk2-70-cdp4.uiu.fyi&alpn=h2%2Ch3&type=xhttp&path=%2Fapi%2Fv2%2F&host=play-msk2-70-cdp4.uiu.fyi&mode=auto&extra=%7B%22noGRPCHeader%22%3Afalse%2C%22scMaxEachPostBytes%22%3A1000000%2C%22scMinPostsIntervalMs%22%3A30%2C%22scStreamUpServerSecs%22%3A%2220-80%22%2C%22xPaddingBytes%22%3A%22100-1000%22%2C%22xmux%22%3A%7B%22cMaxReuseTimes%22%3A0%2C%22hKeepAlivePeriod%22%3A30%2C%22hMaxRequestTimes%22%3A%22600-900%22%2C%22hMaxReusableSecs%22%3A%221800-3000%22%2C%22maxConnections%22%3A1%7D%7D&fp=edge#%F0%9F%87%AA%F0%9F%87%B8%20Spain%20%7C%20%F0%9F%8C%90%20%5B%2ACIDR%5D%20VK
-vless://ac100002-eb6f-11f0-8d36-0242be341edf@212.233.78.18:443?encryption=none&security=tls&sni=play-msk2-70-cdp4.uiu.fyi&alpn=h2%2Ch3&type=xhttp&path=%2Fapi%2Fv2%2F&host=play-msk2-70-cdp4.uiu.fyi&mode=auto&extra=%7B%22noGRPCHeader%22%3Afalse%2C%22scMaxEachPostBytes%22%3A1000000%2C%22scMinPostsIntervalMs%22%3A30%2C%22scStreamUpServerSecs%22%3A%2220-80%22%2C%22xPaddingBytes%22%3A%22100-1000%22%2C%22xmux%22%3A%7B%22cMaxReuseTimes%22%3A0%2C%22hKeepAlivePeriod%22%3A30%2C%22hMaxRequestTimes%22%3A%22600-900%22%2C%22hMaxReusableSecs%22%3A%221800-3000%22%2C%22maxConnections%22%3A1%7D%7D&fp=firefox#%F0%9F%87%AA%F0%9F%87%B8%20Spain%20%7C%20%F0%9F%8C%90%20%5B%2ACIDR%5D%20VK
-vless://ac100002-eb6f-11f0-8d36-0242be341edf@212.233.78.18:443?encryption=none&security=tls&sni=play-msk2-70-cdp4.uiu.fyi&alpn=h2%2Ch3&type=xhttp&path=%2Fapi%2Fv2%2F&host=play-msk2-70-cdp4.uiu.fyi&mode=auto&extra=%7B%22noGRPCHeader%22%3Afalse%2C%22scMaxEachPostBytes%22%3A1000000%2C%22scMinPostsIntervalMs%22%3A30%2C%22scStreamUpServerSecs%22%3A%2220-80%22%2C%22xPaddingBytes%22%3A%22100-1000%22%2C%22xmux%22%3A%7B%22cMaxReuseTimes%22%3A0%2C%22hKeepAlivePeriod%22%3A30%2C%22hMaxRequestTimes%22%3A%22600-900%22%2C%22hMaxReusableSecs%22%3A%221800-3000%22%2C%22maxConnections%22%3A1%7D%7D&fp=safari#%F0%9F%87%AA%F0%9F%87%B8%20Spain%20%7C%20%F0%9F%8C%90%20%5B%2ACIDR%5D%20VK
-vless://cacf23fd-33ba-47f7-ad31-15dfd6d64ae7@185.130.115.122:443/?type=tcp&encryption=none&flow=&security=tls&sni=ru.reddotcorp.org&fp=chrome#%F0%9F%87%B7%F0%9F%87%BA%20Russia%20%7C%20%5B%2ACIDR%5D%20VK
-vless://cacf23fd-33ba-47f7-ad31-15dfd6d64ae7@185.130.115.122:443/?type=tcp&encryption=none&flow=&security=tls&sni=ru.reddotcorp.org&fp=qq#%F0%9F%87%B7%F0%9F%87%BA%20Russia%20%7C%20%5B%2ACIDR%5D%20VK
-vless://cacf23fd-33ba-47f7-ad31-15dfd6d64ae7@185.130.115.122:443/?type=tcp&encryption=none&flow=&security=tls&sni=ru.reddotcorp.org&fp=safari#%F0%9F%87%B7%F0%9F%87%BA%20Russia%20%7C%20%5B%2ACIDR%5D%20VK
-vless://23692a81-6732-4a36-ba57-1dac59250096@ru.puflino.com:443?encryption=none&type=tcp&security=tls&sni=ru.reddotcorp.org&fp=chrome#%F0%9F%87%B7%F0%9F%87%BA%20Russia%20%5B%2ACIDR%5D%20VK
-vless://23692a81-6732-4a36-ba57-1dac59250096@ru.puflino.com:443?encryption=none&type=tcp&security=tls&sni=ru.reddotcorp.org&fp=firefox#%F0%9F%87%B7%F0%9F%87%BA%20Russia%20%5B%2ACIDR%5D%20VK
-vless://23692a81-6732-4a36-ba57-1dac59250096@ru.puflino.com:443?encryption=none&type=tcp&security=tls&sni=ru.reddotcorp.org&fp=qq#%F0%9F%87%B7%F0%9F%87%BA%20Russia%20%5B%2ACIDR%5D%20VK
-vless://cacf23fd-33ba-47f7-ad31-15dfd6d64ae7@185.130.115.122:443/?type=tcp&encryption=none&flow=&security=tls&sni=ru.reddotcorp.org&fp=firefox#%F0%9F%87%B7%F0%9F%87%BA%20Russia%20%5B%2ACIDR%5D%20VK
+vless://01859903-3904-4787-8390-31b47dc2d7b9@node-250-bb3.whitenw.net:4443?encryption=none&flow=xtls-rprx-vision&type=tcp&security=reality&sni=yandex.ru&pbk=i3F_hP7yc9VpcUC2Vn1oAqLyW3hZayGdTybl-VnWdz0&sid=02827ef87f4a23c0&fp=qq#%F0%9F%87%B3%F0%9F%87%B1%20The%20Netherlands%20%7C%20%F0%9F%8C%90%20%5B%2ACIDR%5D%20VK
+vless://01859903-3904-4787-8390-31b47dc2d7b9@node-250-bb3.whitenw.net:4443?encryption=none&flow=xtls-rprx-vision&type=tcp&security=reality&sni=yandex.ru&pbk=i3F_hP7yc9VpcUC2Vn1oAqLyW3hZayGdTybl-VnWdz0&sid=02827ef87f4a23c0&fp=android#%F0%9F%87%B3%F0%9F%87%B1%20The%20Netherlands%20%7C%20%F0%9F%8C%90%20%7C%20%5B%2ACIDR%5D%20VK
+vless://01859903-3904-4787-8390-31b47dc2d7b9@node-250-bb3.whitenw.net:4443?encryption=none&flow=xtls-rprx-vision&type=tcp&security=reality&sni=yandex.ru&pbk=i3F_hP7yc9VpcUC2Vn1oAqLyW3hZayGdTybl-VnWdz0&sid=02827ef87f4a23c0&fp=chrome#%F0%9F%87%B3%F0%9F%87%B1%20The%20Netherlands%20%7C%20%F0%9F%8C%90%20%7C%20%5B%2ACIDR%5D%20VK
+vless://01859903-3904-4787-8390-31b47dc2d7b9@node-250-bb3.whitenw.net:4443?encryption=none&flow=xtls-rprx-vision&type=tcp&security=reality&sni=yandex.ru&pbk=i3F_hP7yc9VpcUC2Vn1oAqLyW3hZayGdTybl-VnWdz0&sid=02827ef87f4a23c0&fp=edge#%F0%9F%87%B3%F0%9F%87%B1%20The%20Netherlands%20%7C%20%F0%9F%8C%90%20%7C%20%5B%2ACIDR%5D%20VK
+vless://01859903-3904-4787-8390-31b47dc2d7b9@node-250-bb3.whitenw.net:4443?encryption=none&flow=xtls-rprx-vision&type=tcp&security=reality&sni=yandex.ru&pbk=i3F_hP7yc9VpcUC2Vn1oAqLyW3hZayGdTybl-VnWdz0&sid=02827ef87f4a23c0&fp=ios#%F0%9F%87%B3%F0%9F%87%B1%20The%20Netherlands%20%7C%20%F0%9F%8C%90%20%7C%20%5B%2ACIDR%5D%20VK
