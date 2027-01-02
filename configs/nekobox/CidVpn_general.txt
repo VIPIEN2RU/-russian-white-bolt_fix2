@@ -1,6 +1,6 @@
 # CidVpn_general
 # Source: https://raw.githubusercontent.com/CidVpn/cid-vpn-config/refs/heads/main/general.txt
-# Updated: 2027-01-01T19:10:26.168377+00:00
+# Updated: 2027-01-02T01:50:31.697794+00:00
 # Total: 359
 # Protocols: other: 2, vless: 357
 
